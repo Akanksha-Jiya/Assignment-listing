@@ -1,0 +1,46 @@
+<div class="section">
+  <div class="section-header">
+    <h5>Webinars based on cardiology</h5>
+    <button class="view-all">View all</button>
+  </div>
+
+  <div class="card-container">
+    <div class="webinar-card" *ngFor="let web of webinars">
+      <div class="video-container">
+        <video
+          *ngIf="web.videoUrl"
+          [src]="web.videoUrl"
+          controls
+          preload="metadata">
+        </video>
+        <img
+          *ngIf="web.thumbnailUrl"
+          [src]="web.thumbnailUrl"
+          alt="{{ web.title }}"
+        />
+        <span *ngIf="web.duration" class="duration">{{ web.duration }}</span>
+      </div>
+
+      <div class="card-body">
+        <p class="credits"><i class="bi bi-star-fill"></i> {{ web.credits }}</p>
+        <h5>{{ web.title }}</h5>
+        <p class="by">
+          <i class="bi bi-person-circle me-2 text-secondary"></i>by {{ web.by }}
+        </p>
+
+        <div class="related">
+          <span class="related-label">RELATED GUIDELINE</span>
+          <p>{{ web.highlight }}</p>
+        </div>
+
+        <div class="actions">
+          <div *ngIf="web.goesLiveOn" class="live-time">
+            <span>Goes live on</span><br />
+            <strong>{{ web.goesLiveOn }}</strong>
+          </div>
+          <button class="btn-action" [style.width]="web.goesLiveOn ? '100px' : '100%'">{{ web.action }}</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

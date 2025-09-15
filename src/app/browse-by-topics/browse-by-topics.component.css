@@ -1,0 +1,51 @@
+.section {
+  margin: 0 10%;
+  
+  .section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  .view-all {
+  background: none;
+  border: 1px solid #ddd;
+  padding: 6px 14px;
+  border-radius: 6px;
+  font-size: 13px;
+  cursor: pointer;
+  } 
+ }
+
+ .topics-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  background: #e6f7fb;
+  padding: 16px;
+  border-radius: 12px;
+  margin-top: 10px;
+
+  .topic{
+  background: #fff;
+  border: 1px solid #cce7f0;
+  border-radius: 20px;
+  padding: 6px 14px;
+  font-size: 13px;
+  color: #333;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+ }
+
+.topic:hover {
+  background: #d1f0f8;
+  border-color: #99d8e6;
+  }
+ }
+}
+
+.section-header h5 {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0;
+}
+

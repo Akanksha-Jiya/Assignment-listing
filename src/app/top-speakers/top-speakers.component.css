@@ -1,0 +1,82 @@
+.section {
+  margin: 5% 10%;
+  .view-all {
+    background: none;
+    border: 1px solid #ddd;
+    padding: 6px 14px;
+    border-radius: 6px;
+    font-size: 13px;
+    cursor: pointer;
+  }
+  .section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+    h5 {
+      font-size: 16px;
+      font-weight: 600;
+      margin: 0;
+    }
+  }
+
+  .speakers-container {
+  display: flex;
+  gap: 16px;
+  overflow: hidden;
+  padding: 10px 0;
+
+  .speaker-card {
+  min-width: 180px;
+  background: linear-gradient(to bottom, #fdf3ef, #fff);
+  border-radius: 10px;
+  padding: 16px;
+  text-align: center;
+  flex-shrink: 0;
+
+  .avatar-container {
+  position: relative;
+  display: inline-block;
+   }
+  }
+ }
+}
+
+.avatar {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  border: 3px solid transparent;
+  object-fit: cover;
+}
+
+.avatar-container.live .avatar {
+  border-color: red;
+}
+
+.live-badge {
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: red;
+  color: white;
+  font-size: 11px;
+  padding: 2px 6px;
+  border-radius: 12px;
+}
+
+.speaker-card h4 {
+  margin: 12px 0 4px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.arrow {
+  font-size: 16px;
+  margin-left: 4px;
+}
+
+.speaker-card p {
+  font-size: 13px;
+  color: #555;
+}

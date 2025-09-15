@@ -1,0 +1,36 @@
+<section class="webinars-page">
+  <div class="webinar-tabs">
+    <h2>Webinar</h2>
+    <div class="tabs">
+      <button
+        class="tab"
+        [class.active]="selectedTab === 'forYou'"
+        (click)="selectTab('forYou')"
+      >
+        For you
+      </button>
+      <button
+        class="tab"
+        [class.active]="selectedTab === 'live'"
+        (click)="selectTab('live')"
+      >
+        Live
+      </button>
+      <button
+        class="tab"
+        [class.active]="selectedTab === 'upcoming'"
+        (click)="selectTab('upcoming')"
+      >
+        Upcoming
+      </button>
+    </div>
+  </div>
+
+  <app-live-webinars></app-live-webinars>
+  <app-upcoming-webinars></app-upcoming-webinars>
+  <app-continue-watching></app-continue-watching>
+  <app-cardiology-webinars></app-cardiology-webinars>
+  <app-top-speakers></app-top-speakers>
+  <app-browse-by-topics></app-browse-by-topics>
+  <app-webinars-you-may-like></app-webinars-you-may-like>
+</section>

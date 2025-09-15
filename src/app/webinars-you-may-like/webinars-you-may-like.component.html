@@ -1,0 +1,115 @@
+<div class="webinars-section">
+  <div class="filters">
+  <h5>Webinars you may like</h5>
+    <details class="filter-group">
+      <summary>Speciality</summary>
+      <ul>
+        <li
+          *ngFor="
+            let s of [
+              'Acupuncture',
+              'Allergy and Immunology',
+              'Anesthesiology',
+              'Clinical Nutrition',
+              'General Practitioner'
+            ]
+          "
+        >
+          <input type="checkbox" id="{{ s }}" />
+          <label for="{{ s }}">{{ s }}</label>
+        </li>
+      </ul>
+    </details>
+    <details class="filter-group">
+      <summary>Topics</summary>
+      <ul>
+        <li>
+          <input type="checkbox" id="topic1" /><label for="topic1">Cardiology</label>
+        </li>
+        <li>
+          <input type="checkbox" id="topic2" /><label for="topic2">Dermatology</label>
+        </li>
+      </ul>
+    </details>
+
+    <details class="filter-group">
+      <summary>Speakers</summary>
+      <ul>
+        <li>
+          <input type="checkbox" id="sp1" /><label for="sp1">Dr. John</label>
+        </li>
+        <li>
+          <input type="checkbox" id="sp2" /><label for="sp2">Dr. Anna</label>
+        </li>
+      </ul>
+    </details>
+
+    <details class="filter-group">
+      <summary>Pharma & associations</summary>
+      <ul>
+        <li>
+          <input type="checkbox" id="ph1" /><label for="ph1">Pfizer</label>
+        </li>
+        <li>
+          <input type="checkbox" id="ph2" /><label for="ph2">Roche</label>
+        </li>
+      </ul>
+    </details>
+  </div>
+
+  <div class="webinars-grid">
+    <div class="webinar-card" *ngFor="let webi of webinars">
+      <div class="card-header">
+        <div class="org">
+          <strong>{{ webi.by }}</strong>
+          <span class="sponsored">Sponsored by Roche</span>
+          <span class="time">· 30 min ago</span>
+        </div>
+        <button class="follow-btn">+ {{ webi.action }}</button>
+      </div>
+
+      <div class="thumbnail">
+        <img [src]="webi.thumbnailUrl" [alt]="webi.title" />
+        <span class="duration">{{ webi.duration }}</span>
+      </div>
+
+      <div class="card-content">
+        <p class="credits">
+          <i class="bi bi-star-fill"></i> {{ webi.credits }}
+          <span *ngIf="webi.expiring" class="expiring">({{ webi.expiring }})</span>
+        </p>
+        <h5>{{ webi.title }}</h5>
+
+        <div class="highlight">
+          <span class="highlight-label">KEY HIGHLIGHTS</span>
+          <p>{{ webi.highlight }}</p>
+        </div>
+      </div>
+
+      <div class="card-footer">
+        <span>{{ webi.likes }} Likes</span>
+        <span>{{ webi.comments }} Comments</span>
+        <span>{{ webi.views }} Views</span>
+      </div>
+
+      <div class="card-actions">
+        <button>
+          <i class="bi bi-hand-thumbs-up"></i>
+          <span>Like</span>
+        </button>
+        <button>
+          <i class="bi bi-chat-left-text"></i>
+          <span>Comment</span>
+        </button>
+        <button>
+          <i class="bi bi-arrow-repeat"></i>
+          <span>Repost</span>
+        </button>
+        <button>
+          <i class="bi bi-share"></i>
+          <span>Share</span>
+        </button>
+      </div>
+    </div>
+  </div>
+</div>

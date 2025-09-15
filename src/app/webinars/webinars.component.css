@@ -1,0 +1,63 @@
+.webinars-page {
+  display: flex;
+  flex-direction: column;
+}
+
+.webinar-tabs {
+  font-family: Arial, sans-serif;
+  margin: 5% 10%;
+  order: 99;
+}
+
+.webinar-tabs h2 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.tabs {
+  display: flex;
+  gap: 20px;
+}
+
+.tab {
+  background: none;
+  border: none;
+  padding: 10px 0;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  color: #555;
+  position: relative;
+  transition: color 0.2s ease, font-weight 0.2s ease;
+}
+
+.tab.active,
+.tab:hover {
+  color: #000;
+  font-weight: 600;
+}
+
+.tab.active::after,
+.tab:hover::after {
+  content: "";
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: #000;
+}
+
+@media (min-width: 450px) and (max-width: 920px) {
+  .webinar-tabs {
+    order: 1; 
+  }
+  app-webinars-you-may-like { order: 2; }
+  app-live-webinars { order: 3; }
+  app-upcoming-webinars { order: 4; }
+  app-continue-watching { order: 5; }
+  app-cardiology-webinars { order: 6; }
+  app-top-speakers { order: 7; }
+  app-browse-by-topics { order: 8; }
+}

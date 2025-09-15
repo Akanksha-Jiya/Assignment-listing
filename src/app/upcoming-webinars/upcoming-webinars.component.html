@@ -1,0 +1,32 @@
+<div class="section">
+  <div class="section-header">
+    <h5>Upcoming webinars</h5>
+    <button class="view-all">View all</button>
+  </div>
+
+  <div class="card-container">
+    <div class="webinar-card" *ngFor="let web of webinars">
+      <div class="video-container">
+        <img [src]="web.thumbnailUrl" alt="{{ web.title }}" />
+        <span class="duration"><i class="bi bi-star-fill"></i>  {{ web.credits }}</span>
+      </div>
+      <div class="card-body">
+        <h5>{{ web.title }}</h5>
+        <p class="by"><i class="bi bi-person-circle me-2 text-secondary"></i>By {{ web.by }}</p>
+
+        <div class="highlight-box">
+          <span class="label">KEY HIGHLIGHTS</span>
+          <p class="highlight mb-0">{{ web.highlight }}</p>
+        </div>
+
+        <div class="footer">
+          <div class="live-time">
+            <span class="label">Goes live on</span><br />
+            <span>{{ web.goesLiveOn }}</span>
+          </div>
+          <button class="btn-notify"><i class="bi bi-bell"></i>  {{ web.action }}</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

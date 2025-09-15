@@ -1,0 +1,38 @@
+<div class="section">
+  <div class="section-header">
+    <h5>Live webinars</h5>
+    <button class="view-all">View all</button>
+  </div>
+
+  <div class="card-container">
+    <div class="webinar-card" *ngFor="let web of webinars">
+
+      <div class="video-container">
+        <video [src]="web.videoUrl" controls preload="metadata"></video>
+        <div class="live-badge">
+          <span class="live"><i class="bi bi-broadcast me-1"></i> Live</span>
+          <span class="viewers"><i class="bi bi-people-fill me-1"></i> 200+</span>
+        </div>
+        <span class="duration">{{ web.duration }}</span>
+      </div>
+
+      <div class="card-body">
+        <p class="credits">
+          <i class="bi bi-star-fill me-1"></i>{{ web.credits }}
+        </p>
+        <h5>{{ web.title }}</h5>
+
+        <p class="by d-flex align-items-center">
+          <i class="bi bi-person-circle me-2 text-secondary"></i>
+          by {{ web.by }}
+        </p>
+
+        <div class="highlight-box">
+          <span class="label">KEY HIGHLIGHTS</span>
+          <p class="highlight mb-0">{{ web.highlight }}</p>
+        </div>
+        <button class="btn-watch">{{ web.action }}</button>
+      </div>
+    </div>
+  </div>
+</div>

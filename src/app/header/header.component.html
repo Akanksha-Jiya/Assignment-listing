@@ -1,0 +1,56 @@
+<nav class="navbar">
+  <div class="navbar-container">
+    <button class="menu-toggle">
+      <i class="bi bi-list"></i>
+    </button>
+
+    <a class="navbar-logo" routerLink="/">
+      <img src="logo.jpg" alt="Logo" />
+    </a>
+    <form
+      class="navbar-search"
+      role="search">
+      <input
+        type="search"
+        placeholder="Search in docquity"
+        aria-label="Search"/>
+      <button type="submit"><i class="bi bi-search"></i></button>
+    </form>
+
+    <ul class="navbar-menu">
+      <li>
+        <a routerLink="/" class="nav-link">
+          <i class="bi bi-house"></i>
+          <span class="nav-text">Home</span>
+        </a>
+      </li>
+      <li>
+        <a routerLink="/webinars" class="nav-link">
+          <i class="bi bi-person-video2"></i>
+          <span class="nav-text">Webinar</span>
+        </a>
+      </li>
+      <li>
+        <a routerLink="/calendar" class="nav-link">
+          <i class="bi bi-calendar-event"></i>
+          <span class="nav-text">Calendar</span>
+        </a>
+      </li>
+      <li>
+        <a routerLink="/notifications" class="nav-link">
+          <i class="bi bi-bell"></i>
+          <span class="nav-text">Notifications</span>
+        </a>
+      </li>
+    </ul>
+
+    <button class="post-btn">+ Post</button>
+
+    <div class="navbar-profile">
+      <img src="user.jpg" alt="User" />
+      <button class="profile-btn">
+        Aaron <i class="bi bi-caret-down-fill"></i>
+      </button>
+    </div>
+  </div>
+</nav>

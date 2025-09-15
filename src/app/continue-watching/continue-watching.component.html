@@ -1,0 +1,21 @@
+<div class="section">
+  <div class="section-header">
+    <h5>Continue watching</h5>
+    <button class="view-all">View all</button>
+  </div>
+  
+  <div class="card-container">
+    <div class="webinar-card" *ngFor="let web of webinars">
+      <div class="video-container">
+        <video [src]="web.videoUrl" controls preload="metadata"></video>
+        <span class="duration">{{ web.duration }}</span>
+      </div>
+      <div class="card-body">
+        <h5>{{ web.title }}</h5>
+        <p class="by">
+          <i class="bi bi-person-circle me-2 text-secondary"></i>by {{ web.by }}
+        </p>
+      </div>
+    </div>
+  </div>
+</div>

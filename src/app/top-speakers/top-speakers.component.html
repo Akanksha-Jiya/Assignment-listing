@@ -1,0 +1,17 @@
+<div class="section">
+  <div class="section-header">
+    <h5>Top speakers</h5>
+    <button class="view-all">View all</button>
+  </div>
+
+  <div class="speakers-container">
+    <div class="speaker-card" *ngFor="let s of speakers">
+      <div class="avatar-container" [class.live]="s.isLive">
+        <img [src]="s.imageUrl" [alt]="s.name" class="avatar" />
+        <span *ngIf="s.isLive" class="live-badge">Live</span>
+      </div>
+      <h4>{{ s.name }} <span class="arrow">›</span></h4>
+      <p>{{ s.specialization }}</p>
+    </div>
+  </div>
+</div>

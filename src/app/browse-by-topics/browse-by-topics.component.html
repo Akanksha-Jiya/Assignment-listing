@@ -1,0 +1,12 @@
+<div class="section">
+  <div class="section-header">
+    <h5>Browse by topic</h5>
+    <button class="view-all">View all</button>
+  </div>
+
+  <div class="topics-container">
+    <div class="topic" *ngFor="let topic of topics">
+      {{ topic.name }} ({{ topic.count }})
+    </div>
+  </div>
+</div>
